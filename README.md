@@ -2,6 +2,10 @@
 
 A local Wi-Fi controlled educational robotics prototype combining embedded firmware, a responsive browser dashboard, a microwave motion sensor, and a phone-camera computer vision stream.
 
+![Dashboard layout preview with simulated telemetry](docs/dashboard-preview.svg)
+
+*Offline illustration of the implemented dashboard layout. No hardware or camera connected.*
+
 ![System architecture](docs/architecture.svg)
 
 ## What it does
@@ -10,7 +14,7 @@ A local Wi-Fi controlled educational robotics prototype combining embedded firmw
 - Differential steering through a dual-channel L298N motor driver.
 - RCWL-0516 motion status displayed in a radar-style panel (binary motion only, not distance or direction).
 - Mobile IP-camera stream displayed in the dashboard; optional laptop-side OpenCV processing and Flask MJPEG streaming.
-- A drive lock and command timeout in the recovered firmware.
+- Browser-side drive lock and firmware command timeout; neither replaces a physical cutoff.
 
 ## Repository layout
 
@@ -22,6 +26,7 @@ A local Wi-Fi controlled educational robotics prototype combining embedded firmw
 | `vision/rover.py` | Optional camera processing server |
 | `vision/requirements.txt` | Python dependencies |
 | `docs/architecture.svg` | Illustrative system diagram |
+| `docs/dashboard-preview.svg` | Offline dashboard layout illustration |
 
 ## Running the prototype
 
@@ -44,8 +49,9 @@ This repository preserves the latest firmware and dashboard recovered from the p
 
 - Python syntax check: passed.
 - Dashboard JavaScript syntax check: passed.
+- Mock UI checks: locked startup, keyboard command/release, window blur and simulated connection-loss states. No hardware connected.
 - Full ESP32 hardware compilation, camera connection, and integrated physical demonstration: not independently verified.
 - The power distribution PCB and chassis are separate hardware integration work. Do not rely on this repository as certification of a power board or motor-current rating.
 
-Operate only on a trusted private network and with appropriate physical supervision; software stop logic does not replace a physical power cutoff. Real project photos and a hardware demo can be added later.
+Operate only on a trusted private network and with appropriate physical supervision. The browser lock is not a persistent firmware interlock. The firmware command timeout is not a measured stopping time and does not replace a physical power cutoff. Real project photos and a hardware demo can be added later.
 
