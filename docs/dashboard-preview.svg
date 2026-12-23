@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="930" viewBox="0 0 1200 930" role="img" aria-labelledby="title desc">
+<title id="title">Rover Control Station — dashboard preview</title><desc id="desc">Offline illustration of the existing dashboard layout. No camera, ESP32 or hardware is connected.</desc>
+<defs><radialGradient id="joystick"><stop stop-color="#304862"/><stop offset="1" stop-color="#142437"/></radialGradient></defs>
+<rect width="1200" height="930" fill="#0b1018"/>
+<g font-family="Arial, sans-serif" fill="#eaf1fa">
+<text x="50" y="65" font-size="30" font-weight="700">ROVER CONTROL STATION</text>
+<text x="50" y="95" font-size="17" fill="#94a3b8">Radar | Computer Vision | Remote Control</text>
+<text x="50" y="130" font-size="15" font-weight="700" fill="#fbbf24">OFFLINE LAYOUT PREVIEW — SIMULATED TELEMETRY, NO HARDWARE CONNECTED</text>
+<path d="M50 150H1150" stroke="#304256" stroke-width="2"/>
+<g fill="#131c28" stroke="#304256"><rect x="50" y="174" width="630" height="460" rx="15"/><rect x="50" y="650" width="630" height="244" rx="15"/><rect x="696" y="174" width="454" height="720" rx="15"/></g>
+<text x="72" y="211" font-size="20" font-weight="700">Computer Vision</text>
+<rect x="72" y="229" width="586" height="330" rx="10" fill="#080d13" stroke="#304256"/>
+<g transform="translate(338 367)" fill="none" stroke="#54677d" stroke-width="3"><rect width="54" height="38" rx="5"/><circle cx="27" cy="19" r="10"/><path d="M54 10l17 -8v34l-17 -8"/></g>
+<text x="365" y="438" font-size="16" fill="#94a3b8" text-anchor="middle">Camera not connected</text>
+<rect x="72" y="573" width="382" height="39" rx="6" fill="#0b1018" stroke="#304256"/>
+<text x="87" y="598" font-size="14" fill="#94a3b8">Camera URL omitted in offline preview</text>
+<rect x="466" y="573" width="192" height="39" rx="7" fill="#245687"/>
+<text x="562" y="598" font-size="15" font-weight="700" text-anchor="middle">Connect Camera</text>
+<text x="72" y="686" font-size="20" font-weight="700">Doppler Radar</text>
+<g transform="translate(176 780)"><circle r="84" fill="#091b1a" stroke="#32765c" stroke-width="2"/><g stroke="#286248" fill="none"><circle r="25"/><circle r="50"/><circle r="75"/></g><circle r="5" fill="#55e5ab"/></g>
+<text x="287" y="777" font-size="19" font-weight="700" fill="#55e5ab">No motion (simulated)</text>
+<text x="287" y="807" font-size="15">GPIO 34: LOW (mock)</text>
+<text x="287" y="836" font-size="14" fill="#94a3b8">Binary motion status only.</text>
+<text x="287" y="858" font-size="14" fill="#94a3b8">No distance or direction measurement.</text>
+<text x="718" y="211" font-size="20" font-weight="700">Drive Control</text>
+<g fill="#0b1018"><rect x="718" y="230" width="198" height="84" rx="10"/><rect x="930" y="230" width="198" height="84" rx="10"/><rect x="718" y="615" width="198" height="84" rx="10"/><rect x="930" y="615" width="198" height="84" rx="10"/></g>
+<g font-size="16" text-anchor="middle"><text x="817" y="256">Left PWM</text><text x="1029" y="256">Right PWM</text><text x="817" y="641">Steering X</text><text x="1029" y="641">Throttle Y</text></g>
+<g font-size="26" font-weight="700" fill="#55e5ab" text-anchor="middle"><text x="817" y="293">0%</text><text x="1029" y="293">0%</text><text x="817" y="679">0</text><text x="1029" y="679">0</text></g>
+<circle cx="923" cy="467" r="120" fill="url(#joystick)" stroke="#41556a" stroke-width="2"/><circle cx="923" cy="467" r="38" fill="#79a9e5" stroke="#c5ddff" stroke-width="3"/>
+<rect x="718" y="718" width="410" height="43" rx="8" fill="#187052"/><rect x="718" y="774" width="410" height="43" rx="8" fill="#ab3045"/>
+<text x="923" y="745" font-size="15" font-weight="700" text-anchor="middle">ENABLE DRIVE</text><text x="923" y="801" font-size="15" font-weight="700" text-anchor="middle">STOP / LOCK</text>
+<text x="718" y="847" font-size="16">Drive locked • preview only</text>
+<text x="718" y="870" font-size="14" fill="#94a3b8">PWM values represent commands, not measured speed.</text>
+</g></svg>
