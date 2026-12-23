@@ -1,0 +1,7 @@
+**/Config.h
+__pycache__/
+*.pyc
+.venv/
+.env
+*.log
+.DS_Store
